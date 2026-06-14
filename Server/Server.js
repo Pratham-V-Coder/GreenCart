@@ -42,3 +42,6 @@ app.use("/api/contact", contactRouter);
 app.listen(port, () => {
   console.log(`The server is running on http://localhost:${port}`);
 });
+
+
+// MONGODB_URI="mongodb://localhost:27017/greencart"
